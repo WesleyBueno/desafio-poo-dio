@@ -1,3 +1,4 @@
+import br.com.dio.desafio.dominio.Conteudo;
 import br.com.dio.desafio.dominio.Curso;
 import br.com.dio.desafio.dominio.Mentoria;
 
@@ -18,6 +19,8 @@ Curso curso2 = new Curso();
 curso2.setTitulo("Curso javascript");
 curso2.setDescricao("Curso javascript variaveis");
 curso2.setCargaHoraria(8);
+
+
 
 Mentoria mentoria1 = new Mentoria();
 mentoria1.setTitulo("Mentoria java");
